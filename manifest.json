@@ -1,0 +1,13 @@
+{
+  "background_color": "#580c0c",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Su salon",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Su salon",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "description": "SU Salon beauty and barber booking app",
+  "id": "[https://mhshendi7-cyber.github.io/Shendi-product-/]"
+}
